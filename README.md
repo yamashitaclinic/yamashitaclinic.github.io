@@ -1,0 +1,1 @@
+# yamashitaclinic.github.io
